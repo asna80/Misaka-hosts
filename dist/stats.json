@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T10:18:56Z",
+  "generated": "2026-12-03T21:20:40Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,37 +8,37 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45441,
-  "ipv4": 45441,
-  "ipv6": 20091,
+  "domains": 45539,
+  "ipv4": 45539,
+  "ipv6": 20155,
   "status4": {
-    "doh-near-verified": 45425,
-    "doh-resolved": 16
+    "doh-near-verified": 45527,
+    "doh-resolved": 12
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 16,
+    "doh-resolved": 12,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45425
+    "doh-near-verified": 45527
   },
   "status6": {
-    "verified": 16055,
-    "doh-refreshed": 4036
+    "verified": 15616,
+    "doh-refreshed": 4539
   },
   "v6_detail": {
-    "matched_upstream": 16071,
-    "refreshed_by_trusted_doh": 5383,
-    "dropped_stale": 48119,
+    "matched_upstream": 15622,
+    "refreshed_by_trusted_doh": 5883,
+    "dropped_stale": 48063,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 2
+    "doh_failed": 16
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69575,
+      "entries": 69584,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
@@ -71,7 +71,7 @@
         "btdig": 1,
         "buymeacoffee": 2,
         "casimages": 1,
-        "category-ai-!cn": 63,
+        "category-ai-!cn": 59,
         "category-android-app-download": 2,
         "category-anticensorship": 71,
         "category-antivirus": 9,
@@ -414,7 +414,7 @@
         "category-bank-ir": 32,
         "category-bank-jp": 84,
         "category-bank-mm": 30,
-        "category-bank-ru": 228,
+        "category-bank-ru": 229,
         "category-container": 9,
         "category-ecommerce-ru": 2,
         "category-entertainment-ru": 17,
@@ -691,7 +691,7 @@
         "ltn": 2,
         "lysol": 7,
         "mailcom": 4,
-        "mailru-group": 225,
+        "mailru-group": 226,
         "mainichi": 10,
         "manhuagui": 2,
         "manorama": 12,
@@ -705,7 +705,8 @@
         "mega": 7,
         "megafon": 17,
         "messenger": 4,
-        "meta": 7,
+        "meta": 2,
+        "meta-ai": 8,
         "metabrainz": 8,
         "metacritic": 1,
         "metart": 5,
@@ -1127,5 +1128,5 @@
       }
     }
   },
-  "elapsed_sec": 3178.0
+  "elapsed_sec": 2728.6
 }
