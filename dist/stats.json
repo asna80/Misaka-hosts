@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T09:45:31Z",
+  "generated": "2026-12-11T11:07:18Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,33 +8,33 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45457,
-  "ipv4": 45457,
-  "ipv6": 20148,
+  "domains": 45484,
+  "ipv4": 45484,
+  "ipv6": 20158,
   "status4": {
-    "doh-near-verified": 45440,
-    "doh-resolved": 17
+    "doh-near-verified": 45473,
+    "doh-resolved": 11
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 17,
+    "doh-resolved": 11,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45440
+    "doh-near-verified": 45473
   },
   "status6": {
-    "verified": 15924,
-    "doh-refreshed": 4224
+    "verified": 15923,
+    "doh-refreshed": 4235
   },
   "v6_detail": {
-    "matched_upstream": 15938,
-    "refreshed_by_trusted_doh": 5572,
-    "dropped_stale": 48090,
+    "matched_upstream": 15937,
+    "refreshed_by_trusted_doh": 5574,
+    "dropped_stale": 48079,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 1
+    "doh_failed": 11
   },
   "per_source_entries": {
     "geosite": {
@@ -1128,5 +1128,5 @@
       }
     }
   },
-  "elapsed_sec": 3114.0
+  "elapsed_sec": 2692.2
 }
