@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T11:07:18Z",
+  "generated": "2026-12-12T11:29:54Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,37 +8,37 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45484,
-  "ipv4": 45484,
-  "ipv6": 20158,
+  "domains": 45681,
+  "ipv4": 45681,
+  "ipv6": 20174,
   "status4": {
-    "doh-near-verified": 45473,
-    "doh-resolved": 11
+    "doh-near-verified": 45659,
+    "doh-resolved": 22
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 11,
+    "doh-resolved": 22,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45473
+    "doh-near-verified": 45659
   },
   "status6": {
-    "verified": 15923,
-    "doh-refreshed": 4235
+    "verified": 15954,
+    "doh-refreshed": 4220
   },
   "v6_detail": {
-    "matched_upstream": 15937,
-    "refreshed_by_trusted_doh": 5574,
-    "dropped_stale": 48079,
+    "matched_upstream": 15972,
+    "refreshed_by_trusted_doh": 5569,
+    "dropped_stale": 48067,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 11
+    "doh_failed": 6
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69601,
+      "entries": 69614,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
@@ -71,7 +71,7 @@
         "btdig": 1,
         "buymeacoffee": 2,
         "casimages": 1,
-        "category-ai-!cn": 61,
+        "category-ai-!cn": 62,
         "category-android-app-download": 2,
         "category-anticensorship": 71,
         "category-antivirus": 9,
@@ -253,7 +253,6 @@
         "slideshare": 3,
         "snk": 4,
         "softbank": 19,
-        "sourceforge": 4,
         "spiceworks": 2,
         "squareup": 12,
         "starbucks": 66,
@@ -570,7 +569,7 @@
         "godaddy": 4,
         "golang": 8,
         "goodreads": 2,
-        "google-deepmind": 50,
+        "google-deepmind": 57,
         "google-scholar": 76,
         "google-trust-services": 5,
         "grafanalabs": 2,
@@ -882,6 +881,7 @@
         "sony": 100,
         "sonypictures": 14,
         "soundcloud": 3,
+        "sourceforge": 4,
         "sourcehut": 2,
         "soyjakparty": 2,
         "spaceship": 1,
@@ -1128,5 +1128,5 @@
       }
     }
   },
-  "elapsed_sec": 2692.2
+  "elapsed_sec": 3259.8
 }
