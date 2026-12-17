@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T09:58:25Z",
+  "generated": "2026-12-17T02:11:42Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,37 +8,37 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45568,
-  "ipv4": 45568,
-  "ipv6": 20287,
+  "domains": 45573,
+  "ipv4": 45573,
+  "ipv6": 20283,
   "status4": {
-    "doh-near-verified": 45564,
-    "doh-resolved": 4
+    "doh-near-verified": 45566,
+    "doh-resolved": 7
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 4,
+    "doh-resolved": 7,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45564
+    "doh-near-verified": 45566
   },
   "status6": {
-    "verified": 17422,
-    "doh-refreshed": 2865
+    "verified": 16401,
+    "doh-refreshed": 3882
   },
   "v6_detail": {
-    "matched_upstream": 17428,
-    "refreshed_by_trusted_doh": 4208,
-    "dropped_stale": 47994,
+    "matched_upstream": 16419,
+    "refreshed_by_trusted_doh": 5217,
+    "dropped_stale": 47986,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 5
+    "doh_failed": 17
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69635,
+      "entries": 69639,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
@@ -71,7 +71,7 @@
         "btdig": 1,
         "buymeacoffee": 2,
         "casimages": 1,
-        "category-ai-!cn": 63,
+        "category-ai-!cn": 64,
         "category-android-app-download": 2,
         "category-anticensorship": 71,
         "category-antivirus": 9,
@@ -780,7 +780,7 @@
         "olevod": 9,
         "onedrive": 11,
         "onekey": 4,
-        "openai": 28,
+        "openai": 29,
         "openrec": 2,
         "openstreetmap": 9,
         "openweather": 2,
@@ -1128,5 +1128,5 @@
       }
     }
   },
-  "elapsed_sec": 2687.5
+  "elapsed_sec": 2665.1
 }
