@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:29:51Z",
+  "generated": "2026-12-19T23:58:33Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,41 +8,41 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45069,
-  "ipv4": 45069,
-  "ipv6": 20254,
+  "domains": 45639,
+  "ipv4": 45639,
+  "ipv6": 20307,
   "status4": {
-    "doh-near-verified": 45059,
-    "doh-resolved": 10
+    "doh-near-verified": 45596,
+    "doh-resolved": 43
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 10,
+    "doh-resolved": 43,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45059
+    "doh-near-verified": 45596
   },
   "status6": {
-    "verified": 16054,
-    "doh-refreshed": 4200
+    "verified": 15892,
+    "doh-refreshed": 4415
   },
   "v6_detail": {
-    "matched_upstream": 16108,
-    "refreshed_by_trusted_doh": 5540,
-    "dropped_stale": 47988,
+    "matched_upstream": 15905,
+    "refreshed_by_trusted_doh": 5754,
+    "dropped_stale": 48004,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 3
+    "doh_failed": 4
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69639,
+      "entries": 69667,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
-        "geolocation-!cn": 40,
+        "geolocation-!cn": 39,
         "github": 56,
         "gog": 7,
         "steam": 44,
@@ -71,7 +71,7 @@
         "btdig": 1,
         "buymeacoffee": 2,
         "casimages": 1,
-        "category-ai-!cn": 64,
+        "category-ai-!cn": 72,
         "category-android-app-download": 2,
         "category-anticensorship": 71,
         "category-antivirus": 9,
@@ -82,11 +82,11 @@
         "category-companies": 3,
         "category-consent-management": 14,
         "category-cryptocurrency": 97,
-        "category-dev": 126,
+        "category-dev": 127,
         "category-ecommerce": 19,
         "category-enhance-gaming": 5,
         "category-entertainment": 70,
-        "category-finance": 5,
+        "category-finance": 6,
         "category-forums": 18,
         "category-media": 102,
         "category-mobile-repair": 2,
@@ -186,7 +186,6 @@
         "lowiro": 1,
         "madshi": 4,
         "mapbox": 1,
-        "mastercard": 178,
         "masterclass": 1,
         "mcdonalds": 39,
         "miraheze": 1,
@@ -211,7 +210,6 @@
         "pandanet": 2,
         "pastebin": 1,
         "patreon": 4,
-        "paypal": 233,
         "pearson": 92,
         "picsee": 6,
         "pingpe": 1,
@@ -252,7 +250,6 @@
         "skillshare": 1,
         "slideshare": 3,
         "snk": 4,
-        "softbank": 19,
         "spiceworks": 2,
         "squareup": 12,
         "starbucks": 66,
@@ -281,8 +278,6 @@
         "ubisoft": 31,
         "udacity": 1,
         "udemy": 2,
-        "vercel": 27,
-        "visa": 151,
         "volvo": 204,
         "vrchat": 3,
         "w3schools": 1,
@@ -572,6 +567,7 @@
         "google-deepmind": 58,
         "google-scholar": 76,
         "google-trust-services": 5,
+        "goqsystem": 2,
         "grafanalabs": 2,
         "grapheneos": 16,
         "greatfire": 12,
@@ -696,6 +692,7 @@
         "manorama": 12,
         "manoto": 2,
         "manus": 2,
+        "mastercard": 178,
         "matrix": 9,
         "matters": 4,
         "meadjohnson": 4,
@@ -792,6 +789,7 @@
         "paofuyun": 2,
         "paskoocheh": 1,
         "pawchive": 2,
+        "paypal": 233,
         "pbs": 1,
         "pccw": 4,
         "pchome": 13,
@@ -876,6 +874,7 @@
         "smartone": 15,
         "smtiaojiaoshi": 2,
         "snap": 9,
+        "softbank": 19,
         "softether": 2,
         "sonemic": 6,
         "sony": 100,
@@ -959,11 +958,13 @@
         "v8": 2,
         "vanish": 46,
         "veet": 43,
+        "vercel": 32,
         "verisign": 33,
         "verizon": 15,
         "viber": 6,
         "vilavpn": 9,
         "vimeo": 16,
+        "visa": 151,
         "visualarts": 14,
         "viu": 6,
         "vixengroup": 9,
@@ -1128,5 +1129,5 @@
       }
     }
   },
-  "elapsed_sec": 2688.1
+  "elapsed_sec": 2932.6
 }
