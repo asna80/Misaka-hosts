@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T23:58:33Z",
+  "generated": "2026-12-21T00:28:10Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,37 +8,37 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45639,
-  "ipv4": 45639,
-  "ipv6": 20307,
+  "domains": 45656,
+  "ipv4": 45656,
+  "ipv6": 20303,
   "status4": {
-    "doh-near-verified": 45596,
-    "doh-resolved": 43
+    "doh-near-verified": 45650,
+    "doh-resolved": 6
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 43,
+    "doh-resolved": 6,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45596
+    "doh-near-verified": 45650
   },
   "status6": {
-    "verified": 15892,
-    "doh-refreshed": 4415
+    "verified": 16112,
+    "doh-refreshed": 4191
   },
   "v6_detail": {
-    "matched_upstream": 15905,
-    "refreshed_by_trusted_doh": 5754,
-    "dropped_stale": 48004,
+    "matched_upstream": 16124,
+    "refreshed_by_trusted_doh": 5533,
+    "dropped_stale": 48070,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 4
+    "doh_failed": 2
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69667,
+      "entries": 69729,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
@@ -71,7 +71,7 @@
         "btdig": 1,
         "buymeacoffee": 2,
         "casimages": 1,
-        "category-ai-!cn": 72,
+        "category-ai-!cn": 73,
         "category-android-app-download": 2,
         "category-anticensorship": 71,
         "category-antivirus": 9,
@@ -235,7 +235,7 @@
         "realtype": 2,
         "rebrandly": 2,
         "reurl": 1,
-        "riot": 52,
+        "riot": 74,
         "roblox": 51,
         "rsshub": 1,
         "rsshub-3rd": 19,
@@ -728,6 +728,7 @@
         "movefree": 6,
         "moxing": 2,
         "mozilla": 60,
+        "mrbeast": 8,
         "msi": 2,
         "mts-ru": 15,
         "mubi": 2,
@@ -1129,5 +1130,5 @@
       }
     }
   },
-  "elapsed_sec": 2932.6
+  "elapsed_sec": 2868.7
 }
