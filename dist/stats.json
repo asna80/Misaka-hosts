@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T00:28:10Z",
+  "generated": "2026-12-24T01:23:00Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,37 +8,37 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45656,
-  "ipv4": 45656,
-  "ipv6": 20303,
+  "domains": 45649,
+  "ipv4": 45649,
+  "ipv6": 20292,
   "status4": {
-    "doh-near-verified": 45650,
-    "doh-resolved": 6
+    "doh-near-verified": 45646,
+    "doh-resolved": 3
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 6,
+    "doh-resolved": 3,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45650
+    "doh-near-verified": 45646
   },
   "status6": {
-    "verified": 16112,
-    "doh-refreshed": 4191
+    "verified": 16052,
+    "doh-refreshed": 4240
   },
   "v6_detail": {
-    "matched_upstream": 16124,
-    "refreshed_by_trusted_doh": 5533,
+    "matched_upstream": 16070,
+    "refreshed_by_trusted_doh": 5587,
     "dropped_stale": 48070,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 2
+    "doh_failed": 4
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69729,
+      "entries": 69731,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
@@ -411,7 +411,7 @@
         "category-bank-ru": 230,
         "category-container": 9,
         "category-ecommerce-ru": 2,
-        "category-entertainment-ru": 17,
+        "category-entertainment-ru": 18,
         "category-ipfs": 19,
         "category-novel": 3,
         "category-ntp-cn": 0,
@@ -1130,5 +1130,5 @@
       }
     }
   },
-  "elapsed_sec": 2868.7
+  "elapsed_sec": 3252.1
 }
