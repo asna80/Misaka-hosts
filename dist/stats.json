@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:23:00Z",
+  "generated": "2026-12-25T01:14:52Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,37 +8,37 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45649,
-  "ipv4": 45649,
-  "ipv6": 20292,
+  "domains": 45624,
+  "ipv4": 45624,
+  "ipv6": 20305,
   "status4": {
-    "doh-near-verified": 45646,
-    "doh-resolved": 3
+    "doh-near-verified": 45619,
+    "doh-resolved": 5
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 3,
+    "doh-resolved": 5,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45646
+    "doh-near-verified": 45619
   },
   "status6": {
-    "verified": 16052,
-    "doh-refreshed": 4240
+    "verified": 16801,
+    "doh-refreshed": 3504
   },
   "v6_detail": {
-    "matched_upstream": 16070,
-    "refreshed_by_trusted_doh": 5587,
-    "dropped_stale": 48070,
+    "matched_upstream": 16816,
+    "refreshed_by_trusted_doh": 4851,
+    "dropped_stale": 48045,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 4
+    "doh_failed": 26
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69731,
+      "entries": 69738,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
@@ -370,7 +370,7 @@
         "bestchange": 3,
         "bethesda": 6,
         "bilibili2": 3,
-        "binance": 45,
+        "binance": 46,
         "bitflyer": 2,
         "bitly": 3,
         "bitsquare": 3,
@@ -411,7 +411,7 @@
         "category-bank-ru": 230,
         "category-container": 9,
         "category-ecommerce-ru": 2,
-        "category-entertainment-ru": 18,
+        "category-entertainment-ru": 19,
         "category-ipfs": 19,
         "category-novel": 3,
         "category-ntp-cn": 0,
@@ -564,7 +564,7 @@
         "godaddy": 4,
         "golang": 8,
         "goodreads": 2,
-        "google-deepmind": 58,
+        "google-deepmind": 61,
         "google-scholar": 76,
         "google-trust-services": 5,
         "goqsystem": 2,
@@ -827,7 +827,7 @@
         "razer": 6,
         "readthedocs": 4,
         "realclear": 17,
-        "reddit": 12,
+        "reddit": 13,
         "redhat": 2,
         "redis": 2,
         "redotpay": 5,
@@ -959,7 +959,7 @@
         "v8": 2,
         "vanish": 46,
         "veet": 43,
-        "vercel": 32,
+        "vercel": 34,
         "verisign": 33,
         "verizon": 15,
         "viber": 6,
@@ -1130,5 +1130,5 @@
       }
     }
   },
-  "elapsed_sec": 3252.1
+  "elapsed_sec": 3235.6
 }
