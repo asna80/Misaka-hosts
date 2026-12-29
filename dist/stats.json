@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T00:43:19Z",
+  "generated": "2026-12-29T03:47:03Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,37 +8,37 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45577,
-  "ipv4": 45577,
-  "ipv6": 20322,
+  "domains": 45292,
+  "ipv4": 45292,
+  "ipv6": 20342,
   "status4": {
-    "doh-near-verified": 45568,
-    "doh-resolved": 9
+    "doh-near-verified": 45287,
+    "doh-resolved": 5
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 9,
+    "doh-resolved": 5,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45568
+    "doh-near-verified": 45287
   },
   "status6": {
-    "verified": 16105,
-    "doh-refreshed": 4217
+    "verified": 16511,
+    "doh-refreshed": 3831
   },
   "v6_detail": {
-    "matched_upstream": 16138,
-    "refreshed_by_trusted_doh": 5558,
-    "dropped_stale": 48034,
+    "matched_upstream": 16536,
+    "refreshed_by_trusted_doh": 5188,
+    "dropped_stale": 48045,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 8
+    "doh_failed": 3
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69738,
+      "entries": 69772,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
@@ -87,7 +87,7 @@
         "category-enhance-gaming": 5,
         "category-entertainment": 70,
         "category-finance": 6,
-        "category-forums": 18,
+        "category-forums": 16,
         "category-media": 102,
         "category-mobile-repair": 2,
         "category-netdisk-!cn": 0,
@@ -564,7 +564,7 @@
         "godaddy": 4,
         "golang": 8,
         "goodreads": 2,
-        "google-deepmind": 61,
+        "google-deepmind": 63,
         "google-scholar": 76,
         "google-trust-services": 5,
         "goqsystem": 2,
@@ -831,7 +831,7 @@
         "redhat": 2,
         "redis": 2,
         "redotpay": 5,
-        "regru": 3,
+        "regru": 4,
         "remnawave": 5,
         "rferl": 30,
         "rockstar": 7,
@@ -914,7 +914,7 @@
         "taylorfrancis": 4,
         "teamspeak": 3,
         "technogym": 8,
-        "telegram": 21,
+        "telegram": 22,
         "telekom": 3,
         "temp-mail": 1,
         "terabox": 7,
@@ -946,7 +946,7 @@
         "tver": 5,
         "twca": 1,
         "twitch": 35,
-        "twitter": 24,
+        "twitter": 25,
         "uber": 3,
         "ubiquiti": 6,
         "ucoz": 37,
@@ -955,6 +955,7 @@
         "unity": 11,
         "usersdrive": 2,
         "uu-chat": 22,
+        "v2ex": 3,
         "v2ray": 3,
         "v8": 2,
         "vanish": 46,
@@ -1006,7 +1007,7 @@
         "yomiuri": 13,
         "youjizz": 2,
         "youmind": 3,
-        "youtube": 177,
+        "youtube": 192,
         "yunlaopo": 6,
         "z-library": 48,
         "z3x-team": 2,
@@ -1130,5 +1131,5 @@
       }
     }
   },
-  "elapsed_sec": 2616.3
+  "elapsed_sec": 2666.2
 }
