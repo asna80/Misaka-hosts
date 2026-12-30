@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T03:47:03Z",
+  "generated": "2026-12-30T02:16:49Z",
   "geosite_cats": [
     "geolocation-!cn",
     "steam",
@@ -8,42 +8,42 @@
     "github",
     "category-games-!cn"
   ],
-  "domains": 45292,
-  "ipv4": 45292,
-  "ipv6": 20342,
+  "domains": 45598,
+  "ipv4": 45598,
+  "ipv6": 20357,
   "status4": {
-    "doh-near-verified": 45287,
-    "doh-resolved": 5
+    "doh-near-verified": 45596,
+    "doh-resolved": 2
   },
   "v4_detail": {
     "verified": 0,
     "tier1-grace": 0,
     "carried": 0,
     "cert-mismatch": 0,
-    "doh-resolved": 5,
+    "doh-resolved": 2,
     "critical-grace": 0,
     "dropped": 0,
-    "doh-near-verified": 45287
+    "doh-near-verified": 45596
   },
   "status6": {
-    "verified": 16511,
-    "doh-refreshed": 3831
+    "verified": 16117,
+    "doh-refreshed": 4240
   },
   "v6_detail": {
-    "matched_upstream": 16536,
-    "refreshed_by_trusted_doh": 5188,
-    "dropped_stale": 48045,
+    "matched_upstream": 16137,
+    "refreshed_by_trusted_doh": 5593,
+    "dropped_stale": 48030,
     "unconfirmed_cn_only": 0,
-    "doh_failed": 3
+    "doh_failed": 15
   },
   "per_source_entries": {
     "geosite": {
-      "entries": 69772,
+      "entries": 69775,
       "cats": {
         "category-games-!cn": 39,
         "epicgames": 28,
         "geolocation-!cn": 39,
-        "github": 56,
+        "github": 36,
         "gog": 7,
         "steam": 44,
         "0x0": 1,
@@ -71,7 +71,7 @@
         "btdig": 1,
         "buymeacoffee": 2,
         "casimages": 1,
-        "category-ai-!cn": 73,
+        "category-ai-!cn": 71,
         "category-android-app-download": 2,
         "category-anticensorship": 71,
         "category-antivirus": 9,
@@ -81,7 +81,7 @@
         "category-communication": 1,
         "category-companies": 3,
         "category-consent-management": 14,
-        "category-cryptocurrency": 97,
+        "category-cryptocurrency": 98,
         "category-dev": 127,
         "category-ecommerce": 19,
         "category-enhance-gaming": 5,
@@ -97,7 +97,7 @@
         "category-porn": 5953,
         "category-proxy-tunnels": 0,
         "category-scholar-!cn": 174,
-        "category-social-media-!cn": 7,
+        "category-social-media-!cn": 9,
         "category-urlshortner": 0,
         "category-vpnservices": 23,
         "category-web-archive": 6,
@@ -155,7 +155,7 @@
         "hcaptcha": 3,
         "heroku": 12,
         "hkedcity": 3,
-        "hoyoverse": 9,
+        "hoyoverse": 10,
         "huanghuagang": 1,
         "humblebundle": 2,
         "hurricaneelectric": 1,
@@ -408,7 +408,7 @@
         "category-bank-ir": 32,
         "category-bank-jp": 84,
         "category-bank-mm": 30,
-        "category-bank-ru": 230,
+        "category-bank-ru": 231,
         "category-container": 9,
         "category-ecommerce-ru": 2,
         "category-entertainment-ru": 19,
@@ -564,7 +564,7 @@
         "godaddy": 4,
         "golang": 8,
         "goodreads": 2,
-        "google-deepmind": 63,
+        "google-deepmind": 64,
         "google-scholar": 76,
         "google-trust-services": 5,
         "goqsystem": 2,
@@ -581,7 +581,7 @@
         "hashicorp": 8,
         "haskell": 3,
         "haveibeenpwned": 2,
-        "hbo": 64,
+        "hbo": 65,
         "headhunter": 8,
         "hentaichen": 6,
         "hentaivn": 4,
@@ -706,7 +706,7 @@
         "metabrainz": 8,
         "metacritic": 1,
         "metart": 5,
-        "microsoft": 257,
+        "microsoft": 258,
         "microsoft-dev": 75,
         "microsoft-pki": 6,
         "mikrotik": 4,
@@ -902,6 +902,7 @@
         "strikingly": 3,
         "stripe": 8,
         "subscene": 2,
+        "suno": 2,
         "surflite": 2,
         "suruga-ya": 2,
         "swag": 3,
@@ -928,7 +929,7 @@
         "thomsonreuters": 28,
         "threads": 2,
         "tidal": 3,
-        "tiktok": 40,
+        "tiktok": 44,
         "tilda": 6,
         "timeweb": 10,
         "tinyurl": 1,
@@ -946,7 +947,7 @@
         "tver": 5,
         "twca": 1,
         "twitch": 35,
-        "twitter": 25,
+        "twitter": 26,
         "uber": 3,
         "ubiquiti": 6,
         "ucoz": 37,
@@ -992,7 +993,7 @@
         "wish": 1,
         "wix": 9,
         "woolite": 5,
-        "wordpress": 10,
+        "wordpress": 12,
         "wwe": 2,
         "wynd": 2,
         "xai": 5,
@@ -1131,5 +1132,5 @@
       }
     }
   },
-  "elapsed_sec": 2666.2
+  "elapsed_sec": 3244.4
 }
